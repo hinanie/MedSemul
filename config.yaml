@@ -1,0 +1,15 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@mail.com
+      name: Admin
+      password: admin
+
+cookie:
+  expiry_days: 1
+  key: random_signature_key
+  name: auth_cookie
+
+preauthorized:
+  emails:
+    - admin@mail.com
